@@ -1,0 +1,13 @@
+{
+  "name": "approval-workflow-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node demo/run.ts",
+    "test": "node --test tests/*.test.ts"
+  }
+}
